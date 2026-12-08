@@ -1,4 +1,4 @@
-#!/usr/bin/venv/bash
+#!/usr/bin/env bash
 set -euo pipefail
 INTERFACE="${1:-wlo1}"
 DURATION="${2:-60}"
