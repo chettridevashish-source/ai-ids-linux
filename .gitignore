@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+.*pyc
+data/*.csv
+!data/sample_traffic.csv
+*.pyc
+*.pcap
+*.pcaping
+models/*.pt
+models/*.joblib
